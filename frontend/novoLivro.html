@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastrar Livro</title>
+    <script src="scripts/novoLivro.js"></script>
+</head>
+<body>
+    <h1>Cadastrar Novo Livro</h1>
+    <form id="formLivro">
+
+        <label for="titulo">Título: </label>
+        <input id="titulo" name="titulo" required>
+
+        <label for="anoPublicacao">Ano de Publicação: </label>
+        <input type="date" id="anoPublicacao" name="anoPublicacao">
+
+        <label for="isbn">ISBN: </label>
+        <input id="isbn" name="isbn">
+
+        <label for="qtdDisponivel">Quantidade de Cópias Disponíveis: </label>
+        <input id="qtdDisponivel" name="qtdDisponivel" type="number">
+        
+        <label for="autor">Autor: </label>
+        <select id="autorSelect" name="autor" required>
+            <!-- options serão geradas aqui -->
+        </select>
+
+        <br>
+
+        <button type="submit">Cadastrar Livro</button>
+    </form>
+
+    <br>
+    <a href="index.html">Voltar</a>
+</body>
+</html>

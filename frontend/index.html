@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empréstimos - Biblioteca</title>
+    <script src="scripts/index.js"></script>
+</head>
+<body>
+    <h1>Empréstimos</h1>
+
+    <a href="novoEmprestimo.html">Cadastrar novo Empréstimo</a> 
+    <a href="novoUsuario.html">Cadastrar Usuário</a>
+    <a href="novoAutor.html">Cadastrar Autor</a>
+    <a href="novoLivro.html">Cadastrar Livro</a>
+
+    <table id="emprestimosTable">
+        <thead>
+            <tr>
+            <th>ID</th>
+            <th>Data Empréstimo</th>
+            <th>Data Prevista para Devolução</th>
+            <th>Data Devolução</th>
+            <th>Status</th>
+            <th>Usuário</th>
+            <th>Livros</th>
+            <th>Devolver</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Linhas serão preenchidas pelo JS -->
+        </tbody>
+    </table>
+</body>
+</html>
+
+<style>
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin-top: 20px;
+    }
+    th, td {
+      border: 1px solid #aaa;
+      padding: 8px;
+      text-align: left;
+    }
+    th {
+      background-color: #eee;
+    }
+</style>

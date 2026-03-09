@@ -1,0 +1,18 @@
+DROP DATABASE IF EXISTS op_aula02;
+
+CREATE DATABASE op_aula02;
+
+INSERT INTO autores (nome, nacionalidade, dataNascimento)
+VALUES ('Machado de Assis', 'Brasileira', '1839-06-21');
+
+INSERT INTO autores (nome, nacionalidade, dataNascimento)
+VALUES ('Machado de Assis', 'Brasileira', '1839-06-21');
+
+INSERT INTO usuarios (nome, email, telefone, dataCadastro)
+VALUES ('João Silva', 'joao@email.com', '11999999999', '2026-03-09');
+
+INSERT INTO emprestimos (dataEmprestino, dataDevolucaoPrevista, status, usuario_id)
+VALUES ('2026-03-09', '2026-03-16', 'emprestado', 1);
+
+INSERT INTO emprestimo_livro (emprestimo_id, livro_id)
+VALUES (1, 1);
